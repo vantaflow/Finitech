@@ -388,7 +388,7 @@ Règles basées sur les seuils Bank Al-Maghrib : dépôts >10,000 MAD, retraits 
 
 ## Licence
 
-MIT — [Vanta Flow](https://github.com/vantaflow)
+MIT — [vantaflow](https://github.com/vantaflow)
 
 ---
 
