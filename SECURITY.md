@@ -11,7 +11,7 @@
 If you discover a security vulnerability, please report it responsibly:
 
 1. **DO NOT** create a public GitHub issue
-2. Email: 76207730+vantaflow@users.noreply.github.com
+2. Report it privately through [GitHub Security Advisories](https://github.com/vantaflow/Finitech/security/advisories/new)
 3. Include: description, steps to reproduce, impact assessment
 4. Expected response time: 48 hours
 
